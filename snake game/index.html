@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Multi Level</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Snake Game</h1>
+        
+        <!-- Start Screen -->
+        <div id="startScreen" class="screen">
+            <h2>Select Starting Level</h2>
+            <div class="level-buttons">
+                <button class="level-btn" data-level="1">Level 1 - Easy</button>
+                <button class="level-btn" data-level="2">Level 2 - Medium</button>
+                <button class="level-btn" data-level="3">Level 3 - Hard</button>
+                <button class="level-btn" data-level="4">Level 4 - Expert</button>
+            </div>
+            <div class="high-score">
+                <p>High Score: <span id="highScoreDisplay">0</span></p>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="screen hidden">
+            <div class="game-info">
+                <div class="info-item">
+                    <span>Score: </span>
+                    <span id="currentScore">0</span>
+                </div>
+                <div class="info-item">
+                    <span>Level: </span>
+                    <span id="currentLevel">1</span>
+                </div>
+                <div class="info-item">
+                    <span>Level Score: </span>
+                    <span id="levelScore">0</span>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="controls">
+                <p>Use Arrow Keys or WASD to move</p>
+                <button id="pauseBtn">Pause</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="gameOverScreen" class="screen hidden">
+            <h2>Game Over!</h2>
+            <div class="final-stats">
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <p>Level Reached: <span id="finalLevel">1</span></p>
+                <div id="levelScores"></div>
+            </div>
+            <div class="game-buttons">
+                <button id="restartBtn">Play Again</button>
+                <button id="menuBtn">Main Menu</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
